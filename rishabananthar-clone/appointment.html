@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Book Your Appointment</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="appointment.html">Appointment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <form id="bookingForm">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" required /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required /><br />
+
+      <label for="date">Date:</label><br />
+      <input type="date" id="date" name="date" required /><br />
+
+      <label for="time">Time:</label><br />
+      <input type="time" id="time" name="time" required /><br />
+
+      <label for="service">Service:</label><br />
+      <select id="service" name="service">
+        <option value="Astrology">Astrology</option>
+        <option value="Healing">Healing</option>
+        <option value="Tarot Reading">Tarot Reading</option>
+      </select><br /><br />
+
+      <button type="submit" class="btn">Book Appointment</button>
+    </form>
+
+    <div id="confirmation" style="margin-top:20px;"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Muhil. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
